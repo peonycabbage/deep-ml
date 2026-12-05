@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:37:13.274Z",
+  "generated_at": "2026-12-05T15:54:10.600Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -481,6 +481,19 @@
       "last_pushed_at": "2026-12-05T15:37:11.767Z",
       "language": "python",
       "lines": 6
+    },
+    "intuition:who-to-listen-to": {
+      "kind": "intuition",
+      "id": "who-to-listen-to",
+      "title": "Who should “it” listen to?",
+      "difficulty": "easy",
+      "category": "Attention and language models",
+      "url": "https://www.deep-ml.com/intuition/who-to-listen-to",
+      "path": "intuition/who-to-listen-to-who-should-it-listen-to",
+      "first_solved_at": "2026-12-05T15:54:08.958Z",
+      "last_pushed_at": "2026-12-05T15:54:08.958Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
