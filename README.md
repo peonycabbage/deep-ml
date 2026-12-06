@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**42** solved · 28 problems · 0 labs · 1 math · 13 intuition
+**43** solved · 28 problems · 0 labs · 1 math · 14 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -53,6 +53,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-05 | [solution](intuition/both-lights-green-both-lights-green) |
 | [Confident or cautious](https://www.deep-ml.com/intuition/temperature) | easy | 2026-12-05 | [solution](intuition/temperature-confident-or-cautious) |
+| [Don’t peek](https://www.deep-ml.com/intuition/dont-peek) | easy | 2026-12-06 | [solution](intuition/dont-peek-don-t-peek) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-05 | [solution](intuition/fair-share-fair-share) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-05 | [solution](intuition/grade-calculator-grade-calculator) |
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-05 | [solution](intuition/how-spread-out-how-spread-out) |
