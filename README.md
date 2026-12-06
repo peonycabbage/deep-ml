@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**41** solved · 28 problems · 0 labs · 1 math · 12 intuition
+**42** solved · 28 problems · 0 labs · 1 math · 13 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -56,6 +56,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-05 | [solution](intuition/fair-share-fair-share) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-05 | [solution](intuition/grade-calculator-grade-calculator) |
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-05 | [solution](intuition/how-spread-out-how-spread-out) |
+| [Is the bet worth it?](https://www.deep-ml.com/intuition/fair-price) | easy | 2026-12-06 | [solution](intuition/fair-price-is-the-bet-worth-it) |
 | [Listen and collect](https://www.deep-ml.com/intuition/listen-and-collect) | easy | 2026-12-05 | [solution](intuition/listen-and-collect-listen-and-collect) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-05 | [solution](intuition/match-score-match-score) |
 | [Same birthday in the room](https://www.deep-ml.com/intuition/same-birthday) | easy | 2026-12-05 | [solution](intuition/same-birthday-same-birthday-in-the-room) |
