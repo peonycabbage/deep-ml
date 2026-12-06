@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:11:42.792Z",
+  "generated_at": "2026-12-06T19:24:33.251Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -666,6 +666,17 @@
       "path": "math/0010-matrix-multiplication",
       "first_solved_at": "2026-12-06T19:11:42.202Z",
       "last_pushed_at": "2026-12-06T19:11:42.202Z"
+    },
+    "math:133": {
+      "kind": "math",
+      "id": "133",
+      "title": "Attention as a Soft Dictionary Lookup",
+      "difficulty": "easy",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/133",
+      "path": "math/0133-attention-as-a-soft-dictionary-lookup",
+      "first_solved_at": "2026-12-06T19:24:32.292Z",
+      "last_pushed_at": "2026-12-06T19:24:32.292Z"
     }
   }
 }
