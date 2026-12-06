@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:59:52.755Z",
+  "generated_at": "2026-12-06T19:03:31.489Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -642,6 +642,19 @@
       "path": "math/0033-expectation-and-variance-algebra",
       "first_solved_at": "2026-12-06T18:59:52.066Z",
       "last_pushed_at": "2026-12-06T18:59:52.066Z"
+    },
+    "intuition:how-surprising": {
+      "kind": "intuition",
+      "id": "how-surprising",
+      "title": "How surprising?",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/how-surprising",
+      "path": "intuition/how-surprising-how-surprising",
+      "first_solved_at": "2026-12-06T19:03:30.657Z",
+      "last_pushed_at": "2026-12-06T19:03:30.657Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
