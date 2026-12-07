@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:46:18.218Z",
+  "generated_at": "2026-12-07T19:47:05.164Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -712,6 +712,19 @@
       "path": "math/0032-softmax-and-cross-entropy",
       "first_solved_at": "2026-12-07T19:46:17.253Z",
       "last_pushed_at": "2026-12-07T19:46:17.253Z"
+    },
+    "problem:955": {
+      "kind": "problem",
+      "id": "955",
+      "title": "Simple Self-Attention Without Trainable Weights",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/955",
+      "path": "problems/0955-simple-self-attention-without-trainable-weights",
+      "first_solved_at": "2026-12-07T19:47:04.450Z",
+      "last_pushed_at": "2026-12-07T19:47:04.450Z",
+      "language": "python",
+      "lines": 25
     }
   }
 }
