@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:47:05.164Z",
+  "generated_at": "2026-12-07T21:10:36.706Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -725,6 +725,19 @@
       "last_pushed_at": "2026-12-07T19:47:04.450Z",
       "language": "python",
       "lines": 25
+    },
+    "problem:963": {
+      "kind": "problem",
+      "id": "963",
+      "title": "Scale Attention Scores by sqrt(d_k)",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/963",
+      "path": "problems/0963-scale-attention-scores-by-sqrt-d-k",
+      "first_solved_at": "2026-12-07T21:10:35.968Z",
+      "last_pushed_at": "2026-12-07T21:10:35.968Z",
+      "language": "python",
+      "lines": 24
     }
   }
 }
