@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:21:38.010Z",
+  "generated_at": "2026-12-08T19:09:52.849Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -803,6 +803,17 @@
       "last_pushed_at": "2026-12-08T18:21:37.408Z",
       "language": "python",
       "lines": 46
+    },
+    "math:1": {
+      "kind": "math",
+      "id": "1",
+      "title": "Derivatives and Gradients",
+      "difficulty": "easy",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/1",
+      "path": "math/0001-derivatives-and-gradients",
+      "first_solved_at": "2026-12-08T19:09:52.187Z",
+      "last_pushed_at": "2026-12-08T19:09:52.187Z"
     }
   }
 }
