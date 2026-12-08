@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:36:56.263Z",
+  "generated_at": "2026-12-08T16:40:49.799Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -777,6 +777,19 @@
       "last_pushed_at": "2026-12-08T13:36:55.196Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:957": {
+      "kind": "problem",
+      "id": "957",
+      "title": "Implement Batched Causal Self-Attention",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/957",
+      "path": "problems/0957-implement-batched-causal-self-attention",
+      "first_solved_at": "2026-12-08T16:40:49.122Z",
+      "last_pushed_at": "2026-12-08T16:40:49.122Z",
+      "language": "python",
+      "lines": 36
     }
   }
 }
