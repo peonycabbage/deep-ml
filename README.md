@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**67** solved · 36 problems · 0 labs · 10 math · 21 intuition
+**68** solved · 36 problems · 0 labs · 10 math · 22 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -85,6 +85,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Score a forecaster](https://www.deep-ml.com/intuition/score-a-forecaster) | easy | 2026-12-07 | [solution](intuition/score-a-forecaster-score-a-forecaster) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-06 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [Scores into chances](https://www.deep-ml.com/intuition/scores-into-chances) | easy | 2026-12-05 | [solution](intuition/scores-into-chances-scores-into-chances) |
+| [Send it to the right expert](https://www.deep-ml.com/intuition/send-it-to-the-right-expert) | easy | 2026-12-09 | [solution](intuition/send-it-to-the-right-expert-send-it-to-the-right-expert) |
 | [Too big for the computer](https://www.deep-ml.com/intuition/too-big-for-the-computer) | easy | 2026-12-05 | [solution](intuition/too-big-for-the-computer-too-big-for-the-computer) |
 | [Who should “it” listen to?](https://www.deep-ml.com/intuition/who-to-listen-to) | easy | 2026-12-05 | [solution](intuition/who-to-listen-to-who-should-it-listen-to) |
 | [Word order matters](https://www.deep-ml.com/intuition/word-order-matters) | easy | 2026-12-06 | [solution](intuition/word-order-matters-word-order-matters) |
