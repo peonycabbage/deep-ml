@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**66** solved · 36 problems · 0 labs · 10 math · 20 intuition
+**67** solved · 36 problems · 0 labs · 10 math · 21 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -68,6 +68,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Big team, small bill](https://www.deep-ml.com/intuition/big-team-small-bill) | easy | 2026-12-09 | [solution](intuition/big-team-small-bill-big-team-small-bill) |
 | [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-05 | [solution](intuition/both-lights-green-both-lights-green) |
 | [Confident or cautious](https://www.deep-ml.com/intuition/temperature) | easy | 2026-12-05 | [solution](intuition/temperature-confident-or-cautious) |
 | [Distance, not place](https://www.deep-ml.com/intuition/distance-not-place) | easy | 2026-12-06 | [solution](intuition/distance-not-place-distance-not-place) |
