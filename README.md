@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**72** solved · 39 problems · 0 labs · 11 math · 22 intuition
+**73** solved · 40 problems · 0 labs · 11 math · 22 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -50,6 +50,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Multi-Head Attention with Combined QKV Weight Matrix](https://www.deep-ml.com/problems/959) | medium | 2026-12-08 | [solution](problems/0959-multi-head-attention-with-combined-qkv-weight-matrix) |
 | [Simple Convolutional 2D Layer](https://www.deep-ml.com/problems/41) | medium | 2026-11-07 | [solution](problems/0041-simple-convolutional-2d-layer) |
 | [Single Neuron with Backpropagation](https://www.deep-ml.com/problems/25) | medium | 2026-11-22 | [solution](problems/0025-single-neuron-with-backpropagation) |
+| [Sparse MoE Top-K Routing](https://www.deep-ml.com/problems/229) | medium | 2026-12-09 | [solution](problems/0229-sparse-moe-top-k-routing) |
 | [Implement Multi-Head Attention](https://www.deep-ml.com/problems/94) | hard | 2026-12-08 | [solution](problems/0094-implement-multi-head-attention) |
 
 ## Math
