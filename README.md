@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**75** solved · 40 problems · 0 labs · 12 math · 23 intuition
+**76** solved · 40 problems · 0 labs · 13 math · 23 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -60,6 +60,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Attention as a Soft Dictionary Lookup](https://www.deep-ml.com/math-problems/133) | easy | 2026-12-06 | [solution](math/0133-attention-as-a-soft-dictionary-lookup) |
 | [Derivatives and Gradients](https://www.deep-ml.com/math-problems/1) | easy | 2026-12-08 | [solution](math/0001-derivatives-and-gradients) |
 | [Expectation and Variance Algebra](https://www.deep-ml.com/math-problems/33) | easy | 2026-12-06 | [solution](math/0033-expectation-and-variance-algebra) |
+| [From Thread Index to Memory Address: Row-Major Offsets, Channels and Coalescing](https://www.deep-ml.com/math-problems/331) | easy | 2026-12-12 | [solution](math/0331-from-thread-index-to-memory-address-row-major-offsets-channels-and-coalescing) |
 | [Matrix Basics](https://www.deep-ml.com/math-problems/9) | easy | 2026-12-06 | [solution](math/0009-matrix-basics) |
 | [Probability Fundamentals](https://www.deep-ml.com/math-problems/19) | easy | 2026-12-05 | [solution](math/0019-probability-fundamentals) |
 | [Sizing a CUDA Launch: Ceiling Division, Idle Threads and Grid-Stride Loops](https://www.deep-ml.com/math-problems/330) | easy | 2026-12-12 | [solution](math/0330-sizing-a-cuda-launch-ceiling-division-idle-threads-and-grid-stride-loops) |
