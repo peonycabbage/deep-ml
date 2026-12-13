@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:46:49.918Z",
+  "generated_at": "2026-12-13T12:09:34.421Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -962,6 +962,19 @@
       "path": "math/0331-from-thread-index-to-memory-address-row-major-offsets-channels-and-coalescing",
       "first_solved_at": "2026-12-12T21:46:48.505Z",
       "last_pushed_at": "2026-12-12T21:46:48.505Z"
+    },
+    "intuition:let-the-intern-draft": {
+      "kind": "intuition",
+      "id": "let-the-intern-draft",
+      "title": "Let the intern draft",
+      "difficulty": "easy",
+      "category": "Graphs, noise and speed",
+      "url": "https://www.deep-ml.com/intuition/let-the-intern-draft",
+      "path": "intuition/let-the-intern-draft-let-the-intern-draft",
+      "first_solved_at": "2026-12-13T12:09:34.068Z",
+      "last_pushed_at": "2026-12-13T12:09:34.068Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
