@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**79** solved · 41 problems · 0 labs · 14 math · 24 intuition
+**80** solved · 41 problems · 0 labs · 15 math · 24 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -70,6 +70,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [What the Bias Term Buys: Affine Maps, the Bias Gradient and When It Is Redundant](https://www.deep-ml.com/math-problems/277) | easy | 2026-12-09 | [solution](math/0277-what-the-bias-term-buys-affine-maps-the-bias-gradient-and-when-it-is-redundant) |
 | [Backpropagation and the Chain Rule](https://www.deep-ml.com/math-problems/4) | medium | 2026-12-08 | [solution](math/0004-backpropagation-and-the-chain-rule) |
 | [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-12-06 | [solution](math/0010-matrix-multiplication) |
+| [Multi-Head Attention: Parameters and FLOPs per Layer](https://www.deep-ml.com/math-problems/231) | medium | 2026-12-14 | [solution](math/0231-multi-head-attention-parameters-and-flops-per-layer) |
 | [Scaled Dot-Product Variance: Why Divide by the Square Root of d](https://www.deep-ml.com/math-problems/134) | medium | 2026-12-06 | [solution](math/0134-scaled-dot-product-variance-why-divide-by-the-square-root-of-d) |
 | [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-12-07 | [solution](math/0032-softmax-and-cross-entropy) |
 

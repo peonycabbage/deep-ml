@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:54:14.708Z",
+  "generated_at": "2026-12-14T18:33:32.485Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -999,6 +999,17 @@
       "last_pushed_at": "2026-12-13T21:54:13.929Z",
       "language": "python",
       "lines": 40
+    },
+    "math:231": {
+      "kind": "math",
+      "id": "231",
+      "title": "Multi-Head Attention: Parameters and FLOPs per Layer",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/231",
+      "path": "math/0231-multi-head-attention-parameters-and-flops-per-layer",
+      "first_solved_at": "2026-12-14T18:33:31.750Z",
+      "last_pushed_at": "2026-12-14T18:33:31.750Z"
     }
   }
 }
