@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:02:44.482Z",
+  "generated_at": "2026-12-14T23:58:18.457Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1032,6 +1032,17 @@
       "path": "math/0166-ring-all-reduce-communication-volume-and-time",
       "first_solved_at": "2026-12-14T23:02:43.091Z",
       "last_pushed_at": "2026-12-14T23:02:43.091Z"
+    },
+    "math:167": {
+      "kind": "math",
+      "id": "167",
+      "title": "Tensor Parallelism: Communication per Layer and When It Pays",
+      "difficulty": "medium",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/167",
+      "path": "math/0167-tensor-parallelism-communication-per-layer-and-when-it-pays",
+      "first_solved_at": "2026-12-14T23:58:17.417Z",
+      "last_pushed_at": "2026-12-14T23:58:17.417Z"
     }
   }
 }
