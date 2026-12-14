@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:37:36.671Z",
+  "generated_at": "2026-12-14T23:02:44.482Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1021,6 +1021,17 @@
       "path": "math/0065-speculative-speedup-as-a-geometric-series",
       "first_solved_at": "2026-12-14T19:37:36.150Z",
       "last_pushed_at": "2026-12-14T19:37:36.150Z"
+    },
+    "math:166": {
+      "kind": "math",
+      "id": "166",
+      "title": "Ring All-Reduce: Communication Volume and Time",
+      "difficulty": "medium",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/166",
+      "path": "math/0166-ring-all-reduce-communication-volume-and-time",
+      "first_solved_at": "2026-12-14T23:02:43.091Z",
+      "last_pushed_at": "2026-12-14T23:02:43.091Z"
     }
   }
 }
