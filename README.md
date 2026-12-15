@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**83** solved · 41 problems · 0 labs · 18 math · 24 intuition
+**84** solved · 41 problems · 0 labs · 18 math · 25 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -102,6 +102,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Scores into chances](https://www.deep-ml.com/intuition/scores-into-chances) | easy | 2026-12-05 | [solution](intuition/scores-into-chances-scores-into-chances) |
 | [Send it to the right expert](https://www.deep-ml.com/intuition/send-it-to-the-right-expert) | easy | 2026-12-09 | [solution](intuition/send-it-to-the-right-expert-send-it-to-the-right-expert) |
 | [Too big for the computer](https://www.deep-ml.com/intuition/too-big-for-the-computer) | easy | 2026-12-05 | [solution](intuition/too-big-for-the-computer-too-big-for-the-computer) |
+| [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-15 | [solution](intuition/walk-downhill-walk-downhill) |
 | [Who should “it” listen to?](https://www.deep-ml.com/intuition/who-to-listen-to) | easy | 2026-12-05 | [solution](intuition/who-to-listen-to-who-should-it-listen-to) |
 | [Word order matters](https://www.deep-ml.com/intuition/word-order-matters) | easy | 2026-12-06 | [solution](intuition/word-order-matters-word-order-matters) |
 | [Yes or no chances](https://www.deep-ml.com/intuition/yes-or-no) | easy | 2026-12-05 | [solution](intuition/yes-or-no-yes-or-no-chances) |
