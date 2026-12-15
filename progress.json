@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:43:27.647Z",
+  "generated_at": "2026-12-15T20:53:04.335Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1069,6 +1069,19 @@
       "last_pushed_at": "2026-12-15T18:43:26.691Z",
       "language": "python",
       "lines": 9
+    },
+    "problem:376": {
+      "kind": "problem",
+      "id": "376",
+      "title": "KV Cache for Efficient Autoregressive Attention",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/376",
+      "path": "problems/0376-kv-cache-for-efficient-autoregressive-attention",
+      "first_solved_at": "2026-12-15T20:53:03.321Z",
+      "last_pushed_at": "2026-12-15T20:53:03.321Z",
+      "language": "python",
+      "lines": 34
     }
   }
 }
