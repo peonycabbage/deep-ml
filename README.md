@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**84** solved · 41 problems · 0 labs · 18 math · 25 intuition
+**85** solved · 41 problems · 0 labs · 18 math · 26 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -81,6 +81,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Average on the go](https://www.deep-ml.com/intuition/running-average) | easy | 2026-12-15 | [solution](intuition/running-average-average-on-the-go) |
 | [Big team, small bill](https://www.deep-ml.com/intuition/big-team-small-bill) | easy | 2026-12-09 | [solution](intuition/big-team-small-bill-big-team-small-bill) |
 | [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-05 | [solution](intuition/both-lights-green-both-lights-green) |
 | [Confident or cautious](https://www.deep-ml.com/intuition/temperature) | easy | 2026-12-05 | [solution](intuition/temperature-confident-or-cautious) |
