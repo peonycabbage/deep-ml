@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:53:04.335Z",
+  "generated_at": "2026-12-16T19:09:57.517Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1082,6 +1082,19 @@
       "last_pushed_at": "2026-12-15T20:53:03.321Z",
       "language": "python",
       "lines": 34
+    },
+    "problem:425": {
+      "kind": "problem",
+      "id": "425",
+      "title": "Continuous Batching (In-Flight Batching) Simulator",
+      "difficulty": "medium",
+      "category": "Inference",
+      "url": "https://www.deep-ml.com/problems/425",
+      "path": "problems/0425-continuous-batching-in-flight-batching-simulator",
+      "first_solved_at": "2026-12-16T19:09:56.765Z",
+      "last_pushed_at": "2026-12-16T19:09:56.765Z",
+      "language": "python",
+      "lines": 74
     }
   }
 }
