@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:14:08.011Z",
+  "generated_at": "2026-12-16T21:02:31.199Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1119,6 +1119,17 @@
       "path": "math/0063-arithmetic-intensity-of-matmul-vs-decode-attention",
       "first_solved_at": "2026-12-16T20:14:07.318Z",
       "last_pushed_at": "2026-12-16T20:14:07.318Z"
+    },
+    "math:64": {
+      "kind": "math",
+      "id": "64",
+      "title": "Roofline: Time is the Max of Bytes/BW and FLOPs/Peak",
+      "difficulty": "medium",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/64",
+      "path": "math/0064-roofline-time-is-the-max-of-bytes-bw-and-flops-peak",
+      "first_solved_at": "2026-12-16T21:02:30.541Z",
+      "last_pushed_at": "2026-12-16T21:02:30.541Z"
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**89** solved · 43 problems · 0 labs · 19 math · 27 intuition
+**90** solved · 43 problems · 0 labs · 20 math · 27 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -75,6 +75,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-12-06 | [solution](math/0010-matrix-multiplication) |
 | [Multi-Head Attention: Parameters and FLOPs per Layer](https://www.deep-ml.com/math-problems/231) | medium | 2026-12-14 | [solution](math/0231-multi-head-attention-parameters-and-flops-per-layer) |
 | [Ring All-Reduce: Communication Volume and Time](https://www.deep-ml.com/math-problems/166) | medium | 2026-12-14 | [solution](math/0166-ring-all-reduce-communication-volume-and-time) |
+| [Roofline: Time is the Max of Bytes/BW and FLOPs/Peak](https://www.deep-ml.com/math-problems/64) | medium | 2026-12-16 | [solution](math/0064-roofline-time-is-the-max-of-bytes-bw-and-flops-peak) |
 | [Scaled Dot-Product Variance: Why Divide by the Square Root of d](https://www.deep-ml.com/math-problems/134) | medium | 2026-12-06 | [solution](math/0134-scaled-dot-product-variance-why-divide-by-the-square-root-of-d) |
 | [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-12-07 | [solution](math/0032-softmax-and-cross-entropy) |
 | [Speculative Speedup as a Geometric Series](https://www.deep-ml.com/math-problems/65) | medium | 2026-12-14 | [solution](math/0065-speculative-speedup-as-a-geometric-series) |
