@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:02:31.199Z",
+  "generated_at": "2026-12-22T23:42:48.450Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1130,6 +1130,17 @@
       "path": "math/0064-roofline-time-is-the-max-of-bytes-bw-and-flops-peak",
       "first_solved_at": "2026-12-16T21:02:30.541Z",
       "last_pushed_at": "2026-12-16T21:02:30.541Z"
+    },
+    "math:172": {
+      "kind": "math",
+      "id": "172",
+      "title": "The GPU Memory Hierarchy and the Decode Latency Floor",
+      "difficulty": "medium",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/172",
+      "path": "math/0172-the-gpu-memory-hierarchy-and-the-decode-latency-floor",
+      "first_solved_at": "2026-12-22T23:42:46.826Z",
+      "last_pushed_at": "2026-12-22T23:42:46.826Z"
     }
   }
 }
